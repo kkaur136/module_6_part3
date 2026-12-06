@@ -8,5 +8,3 @@ node_modules/
 .venv/
 get_helm.sh
 
-.github/workflows/
-.github/

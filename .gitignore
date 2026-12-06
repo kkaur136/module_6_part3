@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.pytest_cache/
+node_modules/
+.venv/
+get_helm.sh
+
+.github/workflows/
+.github/
